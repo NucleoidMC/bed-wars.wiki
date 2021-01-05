@@ -5,8 +5,8 @@ This page will not document anything related to the actual process of building a
 
 ### Global Regions
  - `center_spawn`: center of the map at which players will spawn when in the waiting lobby or spectating
- - `emerald_spawn` (*): position at which an emerald spawner will be placed
- - `diamond_spawn` (*): position at which a diamond spawner will be placed
+ - `emerald_spawn`: position at which an emerald spawner will be placed
+ - `diamond_spawn`: position at which a diamond spawner will be placed
  - `illegal`: area within which players will be respawned if they move into it
 
 ### Team Regions
